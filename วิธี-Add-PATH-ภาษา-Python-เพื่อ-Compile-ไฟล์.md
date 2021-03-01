@@ -1,0 +1,1 @@
+### 1.ไปที่Configure System
