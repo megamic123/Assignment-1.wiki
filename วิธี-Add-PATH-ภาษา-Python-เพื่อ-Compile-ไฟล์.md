@@ -5,3 +5,6 @@
 ![](https://user-images.githubusercontent.com/76898237/109528329-257e4b80-7ae7-11eb-9d28-e385a3e740a2.png)
 
 ### 3.วิธีหา path ภายในเครื่อง ให้พิมพ์ในช่อง searchว่า Edit the system
+![](https://user-images.githubusercontent.com/76898237/109528334-26af7880-7ae7-11eb-970f-d386df05b81a.png)
+
+### 4.คลิก Environment Variables...
