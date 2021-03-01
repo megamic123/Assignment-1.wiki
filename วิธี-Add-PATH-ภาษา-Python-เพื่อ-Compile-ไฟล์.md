@@ -8,3 +8,7 @@
 ![](https://user-images.githubusercontent.com/76898237/109528334-26af7880-7ae7-11eb-970f-d386df05b81a.png)
 
 ### 4.คลิก Environment Variables...
+![](https://user-images.githubusercontent.com/76898237/109528339-27e0a580-7ae7-11eb-94db-f639799d4fc7.png)
+
+### 5.Copy Path ที่เก็บ Python ไปเพิ่มลงในช่อง 
+![](https://user-images.githubusercontent.com/76898237/109528343-28793c00-7ae7-11eb-83ce-8a18549e9bb2.png)
